@@ -1,0 +1,164 @@
+/* 1. Aplicar estilos básicos al body */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background-color: lightblue; /* Requisito obligatorio */
+}
+
+/* 2. Modificar los títulos para que sean rojos */
+h1,
+h2,
+h3 {
+  color: red; /* Requisito obligatorio */
+  margin: 10px 0;
+}
+
+/* 3. Dar formato a la imagen general */
+img {
+  width: 400px; /* Requisito obligatorio */
+  height: 300px; /* Requisito obligatorio */
+  margin: auto; /* Requisito obligatorio */
+  display: block; /* Necesario para que 'margin: auto' funcione y se centre */
+}
+
+/* --- Estilos complementarios para el menú --- */
+header {
+  background-color: #4a2c2a;
+  color: white;
+  padding: 20px;
+}
+
+nav h1 {
+  color: white; /* Mantiene el título del menú blanco sobre el fondo oscuro */
+}
+
+nav ul {
+  padding: 0;
+  list-style: none;
+}
+
+nav li {
+  display: inline-block;
+  margin-right: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.brand {
+  margin-bottom: 15px;
+}
+
+/* Solución para que el logo no se estire a 400x300 */
+.logo {
+  width: 60px !important;
+  height: 60px !important;
+  display: inline-block; /* Permite que se alinee al lado del texto */
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+/* ==========================================
+   1. ESTILOS BASE (Pensados para celular)
+   ========================================== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background-color: lightblue; /* fondo azul claro */
+  overflow-x: hidden; /* Evita el scroll horizontal molesto */
+}
+
+h1,
+h2,
+h3 {
+  color: red; /* requisito obligatorio previo */
+}
+
+/* Imagen base adaptada para que no rompa el celular */
+img {
+  max-width: 100%; /* Se encoge si la pantalla es chica */
+  width: 400px; /* Intenta medir 400px si hay espacio */
+  height: auto; /* Mantiene proporción para no deformarse en celular */
+  margin: auto;
+  display: block;
+}
+
+/* El logo de la barra mantiene su tamaño de Bootstrap */
+.logo {
+  width: 40px !important;
+  height: 40px !important;
+}
+
+/* FLEXBOX: Organizar las secciones internamente */
+section {
+  display: flex;
+  flex-direction: column; /* Elementos uno abajo del otro en celular */
+  padding: 20px;
+  margin: 15px;
+  background: rgba(
+    255,
+    255,
+    255,
+    0.8
+  ); /* Fondo blanco traslúcido para leer bien */
+  border-radius: 8px;
+}
+
+/* ==========================================
+   2. MEDIA QUERY PARA TABLET (Pantallas desde 768px)
+   ========================================== */
+@media (min-width: 768px) {
+  /* La imagen ya puede tomar sus medidas obligatorias exactas de 400x300 */
+  img {
+    width: 400px;
+    height: 300px;
+  }
+
+  /* Flexbox en acción: Ponemos el texto al lado de la imagen en el inicio */
+  #inicio {
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+  }
+}
+
+/* ==========================================
+   3. MEDIA QUERY PARA ESCRITORIO (Pantallas desde 1024px)
+   ========================================== */
+@media (min-width: 1024px) {
+  /* CSS GRID: Convertimos el contenedor principal en una cuadrícula */
+  main {
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* Dos columnas: Contenido ancho y barra lateral angosta */
+    gap: 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+  }
+
+  /* Distribución de las secciones en la cuadrícula */
+  #inicio {
+    grid-column: 1 / 3; /* Ocupa todo el ancho de arriba */
+  }
+
+  #productos {
+    grid-column: 1; /* Se queda a la izquierda */
+  }
+
+  #contacto {
+    grid-column: 2; /* Se transforma en nuestra "barra lateral" a la derecha */
+  }
+}
+
+#btn-arriba {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  padding: 10px 14px;
+}

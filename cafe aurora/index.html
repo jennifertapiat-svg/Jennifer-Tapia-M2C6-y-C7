@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Café Aurora</title>
+
+    <!-- 1. Primero cargamos Bootstrap CSS para que aplique sus estilos -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- 2. Después cargamos tus propios estilos para que puedan heredar o modificar cosas si lo necesitas -->
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark bg-transparent">
+        <div class="container-fluid">
+          <!-- Marca y Logo -->
+          <a class="navbar-brand d-flex align-items-center" href="#">
+            <img
+              src="./assets/img/logo-de-cafe.webp"
+              alt="Logo"
+              class="logo me-2"
+            />
+            Café Aurora
+          </a>
+          <!-- Botón de Hamburguesa (Solo se ve en celulares) -->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <!-- Menú de Enlaces -->
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link active" href="#inicio">Inicio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#productos">Productos</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#contacto">Contacto</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Se movió este texto dentro de la sección "inicio" para que mantenga orden con tu CSS Grid/Flexbox -->
+      <section id="inicio">
+        <h2>Bienvenidos a Café Aurora</h2>
+        <p>
+          En Café Aurora, nos apasiona ofrecerte la mejor experiencia cafetera.
+        </p>
+        <img src="./assets/img/taza-de-cafe-.webp" alt="taza de cafe" />
+      </section>
+
+      <section id="productos">
+        <h2>Nuestros Productos</h2>
+        <article class="card">
+          <h3>Café de especialidad</h3>
+          <p>Descubre nuestra selección de cafés premium.</p>
+        </article>
+      </section>
+
+      <section id="contacto">
+        <h2>Contacto</h2>
+        <p>correo: contacto@cafe.aurora.cl</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Café Aurora. Todos los derechos reservados.</p>
+      <button id="btn-arriba">Ir arriba</button>
+    </footer>
+
+    <!-- 3. Enlace oficial completo a JavaScript de Bootstrap (Obligatorio para que funcione el botón) -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
